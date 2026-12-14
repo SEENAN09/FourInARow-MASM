@@ -1,0 +1,8 @@
+COAL PROJECT BUILD COMANDS:-
+
+cd /d "C:\Users\Seenan\Downloads\FourInARow-MASM"
+
+build.cmd
+
+build\FourInARow.exe
+
