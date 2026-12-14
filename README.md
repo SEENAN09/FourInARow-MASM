@@ -54,7 +54,9 @@ You play as **X** and the computer plays as **O**. A piece falls into the lowest
 
 ## Demo video
 
-Open [Releases](../../releases) to download the narrated project demo.
+Open ## Demo video
+
+https://github.com/user-attachments/assets/13baa4ed-f694-4a0d-b050-86146281c171 to download the narrated project demo.
 
 ## Project team
 
